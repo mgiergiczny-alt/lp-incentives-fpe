@@ -1,0 +1,360 @@
+\documentclass[preprint,12pt,authoryear]{elsarticle}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,threeparttable,array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{lineno}
+\newcommand{\tbd}[1]{\textcolor{red}{[#1]}}
+\journal{Forest Policy and Economics}
+
+\begin{document}
+\begin{frontmatter}
+
+\title{Who claims the surplus? Incentives, costs and the multifunctional mandate of the Polish State Forests in European comparison}
+
+\author[wne]{Marek Giergiczny\corref{cor}}
+\ead{e-mail to be added}
+\author[wne]{\tbd{co-authors}}
+\cortext[cor]{Corresponding author.}
+\affiliation[wne]{organization={Faculty of Economic Sciences, University of Warsaw},
+  addressline={Długa 44/50}, postcode={00-241}, city={Warsaw}, country={Poland}}
+
+\begin{abstract}
+Forest laws require state forest organisations to balance timber production with recreation, nature protection and other non-market functions. Whether they have incentives to do so depends on how they are financed and who claims their surplus. We model a self-financing state forest organisation whose revenue comes almost entirely from timber, which plans and monitors its own activities and whose surplus no owner claims. The model predicts high and sticky administrative costs, retention of surplus in reserves controlled by the organisation, and under-provision of non-market functions that require forgoing harvest. We test the economic predictions for the Polish State Forests (PGL LP). In a panel of nine European state forest organisations (2015--2024), PGL LP has the highest administrative intensity (3.3 white-collar staff per 1000 ha against a median of 1.4) and an operating profit of 3.0 EUR per m$^3$ against a median of 16.5 EUR, while its revenues and field costs are close to the median. During the 2021--2023 timber price boom almost none of its additional revenue reached operating profit. Its reports for 2008--2025 show that the windfall went into an internal fund, whose balance rose from PLN 0.9 to 3.2 billion in 2022, while administrative costs rose and did not fall afterwards. Evidence on social conflicts and spatial optimisation of harvest suggests that non-market functions are not provided where they are most valuable. Reforms should combine a predictable claim of the state on the surplus with explicit, separately financed objectives for non-market functions.
+\end{abstract}
+
+\begin{keyword}
+state forest enterprise \sep public enterprise governance \sep managerial discretion \sep residual claimant \sep benchmarking \sep Poland
+\end{keyword}
+\end{frontmatter}
+
+\linenumbers
+
+\section{Introduction}
+
+A forest is at the same time a source of timber, a place of recreation for millions of people and a habitat for many species. These functions are linked but not always compatible. Harvesting generates income, but it changes stand structure, the attractiveness of the forest to visitors and the living conditions of forest organisms. Restricting harvest may improve recreation and nature protection, but at the cost of forgone timber revenue. Forest laws therefore ask public forest managers to balance these functions. The Polish Forest Act defines sustainable forest management as management that maintains the capacity of forests to fulfil ``all important protective, economic and social functions'' and lists the ``continuity and sustainable use of all functions of forests'' among its principles \citep[art.~6 and 8]{forestact1991}.
+
+Whether a public forest organisation strikes this balance at a socially optimal level depends on its incentives, not only on its mandate. Timber revenue is easy to measure and finances the organisation; the value of recreation and biodiversity is hard to measure, varies across space and brings the manager no revenue. This paper asks what incentives the institutional design of a self-financing state forest organisation creates, both for its costs and for the provision of non-market forest functions, and what the evidence says about the economic side of these incentives.
+
+We focus on the Polish State Forests (Państwowe Gospodarstwo Leśne Lasy Państwowe, PGL LP). They manage 7.3 million ha, about a quarter of Poland's land area, supply over 96\% of the timber sold in Poland \citep{seliga2026}, prepare their own forest management plans and finance themselves almost entirely from timber sales. Among nine European state forest organisations, PGL LP has the highest number of white-collar employees per hectare in every year of 2015--2024, although economies of scale would lead one to expect a lean administration. Recent audits by the Polish Supreme Audit Office (NIK) found that the State Forests shared little of their profits with the state, that an internal forest fund grew sharply after 2021, and that the minister's supervision lacks clear legal principles \citep{nik2025,nik2026}.
+
+We argue that these features follow from a standard theory of managerial discretion in organisations without a residual claimant \citep{williamson1963,niskanen1971,migue1974,alchian1972}. PGL LP prepares its own forest management plans, carries them out and controls an internal fund financed by a levy on its own timber sales. Its payment to the state budget is a fixed share of timber revenue rather than of profit, and accumulated surpluses have in the past been taken by the state in ad hoc levies. In such a setting, managers value spending and reserves under their own control more than reported profit. Because non-market functions bring no revenue, those that require forgoing harvest reduce the resources managers control, while those that require spending and raise the organisation's visibility do not. We formalise this in a simple model with spending, retention, a cost of cutting administrative spending once it has been raised, and multiple tasks \citep{holmstrom1991}.
+
+We test the economic predictions of the model with two kinds of evidence. The first is a harmonised panel of nine self-financing state forest organisations in Austria, Bavaria (Germany), the Czech Republic, Finland, Latvia, Lithuania, Poland, Slovakia and Sweden for 2015--2024, built from their annual reports. The second is an 18-year series for PGL LP built from its published financial reports for 2008--2025. The timber price boom of 2021--2023 serves as a common revenue shock in both. For non-market functions we do not attempt a formal test; we discuss the model's predictions and illustrate them with results on social conflicts and spatial optimisation of harvest from a national valuation study \citep{raportLP2026}.
+
+The paper contributes in three ways. First, it provides a harmonised ten-year comparison of the cost structure of European state forest organisations, separating administrative from field costs and expressing both per hectare and per cubic metre harvested. Second, it links the differences to the governance of the surplus, a dimension that the literature on state-owned enterprises regards as central \citep{boardman1989,megginson2001} but that has rarely been applied to public forestry, and it identifies the internal fund as a mechanism through which surplus is kept away from the owner. Third, it shows how a self-financing organisation responds to a large revenue windfall, using only published data. Finally, it connects the governance of the surplus with the provision of non-market functions, showing why stronger profit incentives alone would not fulfil the multifunctional mandate and what reform design would.
+
+\section{Related literature}
+\label{sec:literature}
+
+\paragraph{Comparisons of state forest organisations} Comparative work on European state forest management organisations has mostly been institutional or descriptive. \citet{worldbank2005} reviewed reforms of state forest institutions in Central and Eastern Europe after 1990. \citet{brukas2009} contrasted the German tradition of management for volume with the Scandinavian tradition of management for profit. \citet{liubachyna2017} clustered 15 members of the European State Forest Association on 29 indicators, including employees per 1000 ha and profit per hectare, and placed the Polish State Forests in a profit-oriented cluster with the Slovak, Croatian, Estonian, Austrian, Lithuanian and Irish organisations. \citet{brozek2025} reviewed the legal forms of forest managing entities in the EU and noted weak incentives for cost control in state enterprises, but did not measure costs. None of these studies relates cost structure or the allocation of surplus to who claims it, or examines how costs respond to revenue.
+
+\paragraph{Efficiency of the Polish State Forests} Studies of PGL LP have estimated the technical efficiency of timber production. \citet{siry2001} found substantial technical inefficiency in the 1990s with a stochastic production frontier. \citet{banas2021} used data envelopment analysis for 1990--2019 and attributed the largest efficiency gains to a fourfold reduction in the workforce, and \citet{masternak2019} applied DEA to the 17 regional directorates. These studies take the organisation's objectives as given. They do not ask whether managers have an incentive to minimise costs, or where the surplus goes. A separate Polish literature discusses the forest fund as an instrument for redistributing resources between forest districts \citep{sadowska2023}; recent NIK audits raise questions about how it is used \citep{nik2025}.
+
+\paragraph{Incentives in public forest agencies} The idea that public forest managers lack incentives to control costs has been applied mainly outside Europe. In the United States, \citet{leal1995} compared national forests, which are under no obligation to make a profit, with state trust lands managed for identified beneficiaries, and argued that budgetary incentives in the Forest Service encourage spending. In China, \citet{jiang2016} used a principal--agent model to explain the financial crises of state-owned forest enterprises after managers gained autonomy. We apply the same logic to a European self-financing state forest organisation and add two elements that these studies do not consider: retention of surplus in an internal fund controlled by the organisation, and asymmetric adjustment of administrative costs over the timber price cycle.
+
+\section{Institutional background}
+\label{sec:institutions}
+
+\paragraph{The Polish State Forests} PGL LP manages state-owned forests in Poland under the Forest Act of 1991. It has no legal personality, operates on the principle of financial self-sufficiency and covers its costs from its own revenue, mainly from timber sales \citep{ustawa_lasy2014}. Forest management plans are prepared by a unit belonging to PGL LP, approved by the minister responsible for the environment and implemented by 430 forest districts. Harvesting and silviculture are largely contracted out to private forest service companies, for which PGL LP is the dominant buyer. These companies were created when PGL LP outsourced field work in the 1990s: total employment fell almost fourfold, from 104.3 thousand in 1990 to 26.5 thousand in 2004, but the layoffs mostly involved blue-collar workers \citep{banas2021}. Between 1996 and 2004, when total employment fell from 44.2 to 26.0 thousand, the number of employees in the Forest Service (\emph{Służba Leśna}) grew \citep{sejm2006}. The restructuring therefore removed manual work from the organisation but did not reduce its administration. In 2020, of 25,937 full-time equivalents, 17,590 were in the Forest Service, 6,365 in other non-manual posts and 1,909 were blue-collar workers \citep{pgl_sfg_series}. Since 2016 PGL LP has paid the state budget an amount equal to 2\% of its revenue from timber sales \citep{ustawa_lasy2014}. In 2014 and 2015 it also paid PLN 800 million per year from its own funds. Surpluses are retained mainly in the forest fund, an internal fund that redistributes resources between forest districts. According to \citet{nik2026}, the balance of this fund rose to PLN 3.18 billion in 2022, wage costs rose from PLN 2.4 billion in 2020 to PLN 3.4 billion in 2023, and the minister's supervisory powers are limited compared with the organisation's financial autonomy \citep[see also][]{sadowska2023}.
+
+\paragraph{The comparison group} The other eight organisations are also self-financing and pursue multifunctional missions (Table~\ref{tab:governance}). Four are non-listed public limited companies or comparable entities owned by the state: Österreichische Bundesforste (ÖBf), the commercial arm of Metsähallitus, Latvijas valsts meži (LVM) and Sveaskog. Four are state enterprises: Lesy České republiky (LČR), Bayerische Staatsforsten (BaySF, an institution under public law), Valstybinių miškų urėdija (VMU) and LESY Slovenskej republiky (LESY SR). Most of them transfer a dividend or a dividend-like contribution to the state, which depends on profit. Two exceptions are relevant here. Since financial year 2022, BaySF's transfers have been retained in its own climate forest fund, and LESY SR has been exempt from transfers to the state budget since 2019 \citep{seliga2026}. The organisations also differ in their position in the domestic forest sector (Table~\ref{tab:governance}). Sveaskog, Metsähallitus and ÖBf manage 11--16\% of the forests of their countries, which are dominated by private owners, including large forest companies in Sweden and Finland. The Central European and Baltic organisations manage 29--47\%, alongside a private sector of 31--56\%. PGL LP manages 77\% of Poland's forests and sells over 96\% of the timber offered on the market \citep{seliga2026}; private forests, 19\% of the area, are held mostly in small parcels. Several organisations perform public tasks similar to those of PGL LP. Lithuanian state forests, for example, run the national forest fire prevention system and maintain forest roads outside their own land, Latvian state forests run forest education programmes, and Austrian state forests prepare ecological plans for each district \citep{seliga2026}.
+
+\begin{table}[htbp]\centering\footnotesize
+\begin{threeparttable}
+\caption{The nine state forest organisations.}\label{tab:governance}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{l>{\raggedright\arraybackslash}p{1.7cm}>{\raggedright\arraybackslash}p{2.0cm}rrr>{\raggedright\arraybackslash}p{2.9cm}}
+\toprule
+Organisation & Country & Legal form & Area & Share of & Private & Payment to the state\\
+ & & & (Mha) & forests\tnote{c} & forests\tnote{d} & \\
+\midrule
+ÖBf & Austria & Non-listed PLC & 0.5 & 13\% & 81\% & Dividend \\
+LČR & Czech Rep. & State enterprise & 1.2 & 40\% & 31\% & Dividend-like transfer \\
+BaySF & Bavaria (DE) & State enterprise\tnote{a} & 0.8 & 29\% & 56\% & Retained in own fund since 2022 \\
+Metsähallitus\tnote{b} & Finland & Non-listed PLC & 3.5 & 16\% & 69\% & Dividend \\
+VMU & Lithuania & State enterprise & 1.0--1.1 & 47\% & 39\% & Dividend-like transfer \\
+LVM & Latvia & Non-listed PLC & 1.4 & 40\% & 49\% & Dividend \\
+LESY SR & Slovakia & State enterprise & 0.8--0.9 & 44\% & 39\% & Exempt since 2019 \\
+Sveaskog & Sweden & Non-listed PLC & 3.0--3.1 & 11\% & 75\% & Dividend \\
+PGL LP & Poland & State quasi-enterprise & 7.3 & 77\% & 19\% & 2\% of timber sales revenue \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item Sources: annual reports of the organisations (\ref{app:sources}); transfer rules for BaySF and LESY SR after \citet{seliga2026}. \item[a] Institution under public law (AöR). \item[b] Business operations group only (Metsähallitus Forestry Ltd and other business units); Parks \& Wildlife Finland is excluded. \item[c] Area managed by the organisation as a share of the forest area of the country (Bavaria for BaySF), 2025 \citep{soef2025}; for Bavaria, BWI 2022 \citep{bwi2022bayern}. The Nordic organisations report productive forest land, so their shares are slightly understated. \item[d] Private forest as a share of forest with known public or private ownership, 2020 \citep{soef2025}; Bavaria \citep{agrarbericht2024}.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\section{A model of managerial discretion in a state forest organisation}
+\label{sec:model}
+
+Consider a state forest organisation that sells a planned harvest $Q$ at price $p$. Because the harvest level is set in forest management plans and constrained by sustainability rules, we treat $Q$ as given in the short run. Revenue is $R = pQ$. The organisation pays $c(Q)$ for field work (harvesting and silviculture, mostly contracted out) and spends $A$ on everything else: white-collar staff and their pay, offices, vehicles and other overheads. A minimum level $A_0$ is needed to plan, supervise and sell. The state claims a share $\tau$ of revenue. What remains, $S=(1-\tau)R - c(Q) - A$, can be reported as profit $\pi$, of which the state may claim a share $\theta$, or moved into a reserve $F$ that the organisation controls, such as an internal fund financed by a levy booked as a cost:
+\begin{equation}
+S = (1-\tau)R - c(Q) - A = \pi + F .
+\end{equation}
+
+Managers value spending above $A_0$, because it raises employment, pay and the organisation's political support. They value retained resources only to the extent that they can use them later. We write their objective as
+\begin{equation}
+U = v(A - A_0) + \delta_F F + \delta_\pi (1-\theta)\pi, \qquad v' > 0,\; v'' < 0,
+\label{eq:U}
+\end{equation}
+where $\delta_F$ and $\delta_\pi$ are the values managers attach to one unit of reserve and of retained profit. $\delta_\pi$ is high when an owner monitors costs and rewards managers for profit. It is low when profit cannot be distributed to managers, when reported profit invites higher levies, and when accumulated surplus is likely to be taken in ad hoc transfers. $\delta_F$ is high when the reserve is under the organisation's control and is less visible to the owner than reported profit. The organisation must remain self-financing, $S\geq 0$.
+
+\paragraph{Spending} Optimal spending satisfies
+\begin{equation}
+v'(A^{*} - A_0) = \max\{\delta_F,\ \delta_\pi(1-\theta)\} \equiv \bar\delta .
+\end{equation}
+$A^{*}$ exceeds $A_0$ by more when $\bar\delta$ is low. With an owner who claims the surplus and monitors costs, $\bar\delta$ is high, $A^{*}$ stays close to $A_0$ and does not depend on revenue, and a rise in timber prices shows up in operating profit and in payments to the owner. When $\bar\delta$ is very low, managers spend the whole surplus, $A=(1-\tau)pQ-c(Q)$, and additional revenue passes into spending: $\partial A/\partial R = 1-\tau$. A levy on revenue ($\tau$) does not change this incentive, because it does not make spending more costly for managers. A claim on profit ($\theta$) does, but only if it is applied predictably.
+
+\paragraph{Retention} If $\delta_F > \delta_\pi(1-\theta)$, any surplus not spent is moved into the reserve rather than reported as profit. Reported operating profit then stays low and does not respond to revenue, whether the surplus is spent or retained. A windfall is first absorbed by the reserve, because the marginal value of spending declines while the value of the reserve is constant.
+
+\paragraph{Ratchet} Suppose that cutting administrative spending is costly: reducing $A$ below last year's level $A_{t-1}$ costs $\kappa(A_{t-1}-A_t)$, reflecting collective agreements, political resistance to job cuts and the reputational cost of shrinking the organisation, while raising it is free. Then a revenue increase raises $A$, but a later revenue decline lowers it by less, or not at all if $\kappa\geq v'$. With a reserve available, the organisation can finance unchanged administration from the reserve when revenue falls. Administrative costs then move up in booms and stay up afterwards.
+
+\paragraph{Market position} The value managers attach to the surplus also depends on competition. An organisation that competes with private forest owners for buyers, contractors and staff, and whose costs can be compared with theirs, faces a yardstick that makes discretionary spending visible to the owner and to the public \citep{leibenstein1966}. An organisation that dominates its domestic market faces no such comparison, and the rents from its position relax the self-financing constraint, so that high costs do not show up as losses. In the model, dominance lowers $\bar\delta$ and loosens $S\ge 0$. Governance of the surplus and market position therefore work in the same direction; with few organisations they cannot be separated empirically, and we treat them as complementary sources of weak incentives.
+
+\paragraph{Non-market functions} Let $E_h$ denote non-market functions that require forgoing harvest, such as set-asides, retention of old stands near cities or deadwood, and $E_s$ those that require spending, such as forest education, recreation infrastructure or promotion. Harvest becomes $Q=\bar Q - E_h$, and $E_s$ is part of $A$. The social value of these functions is $B(E_h,E_s)$, but it brings the organisation no revenue. Managers value $E_h$ only through a mission or legal-compliance term $m E_h$ \citep{besley2005}, while every unit of $E_h$ reduces the surplus by the net timber value $p-c'$. They choose $E_h$ where $m=\bar\delta\,(1-\tau)(p-c')$ rather than where $B_{E_h}=(p-c')$. Unless the mission term reflects the full social value, $E_h$ is under-provided. Spending-type functions $E_s$ raise $v$ through employment and visibility and may be provided at or above their social value. Raising the owner's claim on profit raises $\bar\delta$ and therefore lowers $E_h$ further: as in other multitask problems \citep{holmstrom1991}, stronger incentives for the measurable task (timber profit) crowd out the unmeasured ones unless these are contracted separately. A higher timber price has the same effect, which is why the response to a price boom is informative about both channels.
+
+\paragraph{Field costs} Field work is bought from many small contractors in a competitive market. Its unit cost is therefore close to the market price of these services in every organisation and does not depend on governance. A dominant buyer may even keep these prices low.
+
+\subsection{Predictions}
+
+The model yields seven predictions. H1--H4 concern differences between organisations, H5--H6 the behaviour of one organisation over time, and H7 the provision of non-market functions.
+\begin{enumerate}
+\item[H1] \emph{Level.} Spending on administration (white-collar staff and their salaries per hectare and per cubic metre) is higher in organisations whose surplus is not effectively claimed by an owner and which dominate their domestic forest sector, relative to organisations that face an owner's claim and competition from private forestry.
+\item[H2] \emph{Response of profit.} In such organisations, reported operating profit responds less to changes in revenue than in organisations whose owner claims the surplus.
+\item[H3] \emph{Field costs.} Costs of field work per cubic metre do not differ systematically between governance models.
+\item[H4] \emph{Scale.} If administrative costs were driven by technology, larger organisations would have fewer administrative staff per hectare. A large organisation with high administrative intensity points to governance rather than scale.
+\item[H5] \emph{Retention.} A revenue windfall is moved into reserves controlled by the organisation rather than reported as profit or paid to the state.
+\item[H6] \emph{Ratchet.} Administrative costs rise when revenue rises and do not fall when revenue falls, while field costs follow revenue in both directions.
+\item[H7] \emph{Non-market functions.} Functions that require forgoing harvest are not concentrated where their social value is highest; functions that require spending and raise visibility are favoured.
+\end{enumerate}
+We test H1--H6 empirically and discuss H7 in Section~\ref{sec:nonmarket}. The predictions are comparative. They do not imply that the comparison organisations are efficient: they are themselves public organisations and may also carry excess costs. If they do, differences between them and PGL LP understate the excess costs of PGL LP relative to an efficient benchmark.
+
+\section{Data and methods}
+\label{sec:data}
+
+\subsection{Data}
+
+The data come from the annual reports, financial statements and statistical yearbooks of the nine organisations for 2015--2024 \citep{obf_series,lcr_series,baysf_series,metsa_series,vmu_series,lvm_series,pgl_series,sveaskog_series,lsr_series}. \ref{app:sources} lists the documents used for each organisation. Where published reports did not separate the required cost items, the values were supplemented with information provided by the organisations. The data were harmonised following the cost categories used in the annual comparisons of European state forest organisations by \citet{seliga2016}, which we extend to a panel. Monetary values are converted to euro at the ECB exchange rate at the end of each year. Indicators per hectare and per cubic metre are computed from absolute values (revenue, costs, staff numbers, forest area and harvest from own forests).
+
+The indicators are: white-collar (salaried) employees per 1000 ha of forest land; revenue per ha and per m$^3$ harvested in own forests; white-collar salaries per ha, per m$^3$ and as a share of revenue; payments to contractors plus wages of own blue-collar workers (``field costs'') per ha and per m$^3$; operating profit (EBIT) per ha and per m$^3$; net contribution to public finances (direct taxes and charges plus dividends minus subsidies) per ha; and harvest relative to annual increment. We also compute ``other costs'' as revenue minus white-collar salaries, field costs and EBIT. This residual includes materials, energy, depreciation, social security contributions and all other operating costs.
+
+The data have limitations. Accounting standards differ between countries, the line between white-collar and blue-collar staff is drawn differently, and some values are estimates (white-collar salaries and field costs for Sveaskog, and field costs for VMU are missing before 2020). BaySF salaries are missing for 2016--2017. EBIT for Sveaskog is before changes in the value of forest assets. We use 2016--2024 for the main analysis because field costs are not available for 2015.
+
+\paragraph{PGL LP, 2008--2025} For the analysis over time we use the annual financial and economic reports of PGL LP for 2008--2025 and its published balance sheets and profit and loss accounts for 2019--2025 \citep{pgl_sfg_series}. PGL LP reports its profit and loss account in the cost-of-sales format, which separates the cost of products sold from general administrative costs (\emph{koszty ogólnego zarządu}). We use the latter as a direct measure of administrative spending. The reports also give the basic charge to the forest fund (\emph{odpis podstawowy}), a levy on the timber sales of forest districts that is booked as a cost of the districts and credited to a fund managed by the Director General (art.~56--58 of the Forest Act), the balance of the fund, average employment and the average monthly wage. All values are in nominal PLN. We compare the average wage with the national average wage \citep{gus2026}. General administrative costs are not reported for 2010, and values for 2009, 2012 and 2024 were read from scanned pages and checked against the totals in the same tables.
+
+\subsection{Empirical strategy}
+
+We test H1 and H3 by comparing average levels over 2016--2024 and their persistence over time. We test H4 by relating white-collar staff per 1000 ha to forest area on a log--log scale, with and without PGL LP.
+
+For H2 we estimate how operating profit and costs respond to revenue. For each organisation we regress EBIT per hectare on revenue per hectare over 2016--2024; the slope is the share of an additional euro of revenue that reaches operating profit. We then estimate a pooled panel model
+\begin{equation}
+y_{it} = \alpha_i + \lambda_t + \beta R_{it} + \gamma\,(R_{it}\times \mathrm{PL}_i) + \varepsilon_{it},
+\end{equation}
+where $y_{it}$ is EBIT, white-collar salaries, field costs or other costs per hectare, $R_{it}$ is revenue per hectare, $\alpha_i$ and $\lambda_t$ are organisation and year effects, and $\mathrm{PL}_i$ marks PGL LP. The model predicts $\gamma<0$ for EBIT and $\gamma>0$ for costs. Revenue varies mainly with timber prices, which rose sharply in 2021--2023 across Europe, so the year effects absorb common shocks and the slopes are identified from differences in the size of the boom across organisations and from changes within each organisation.
+
+With nine organisations and one ``treated'' organisation, conventional cluster-robust standard errors are unreliable \citep{mackinnon2018}. We therefore report a placebo (permutation) test in the spirit of \citet{conley2011}: we re-estimate the model nine times, each time treating a different organisation as the ``treated'' one, and report the rank of PGL LP among the nine estimates of $\gamma$. Finally, we decompose the change in revenue per hectare between 2016--2019 and 2022--2024 into changes in white-collar salaries, field costs, other costs and EBIT.
+
+For H5 and H6 we follow PGL LP through three episodes: the boom of 2020--2022, the decline of 2022--2025 and the earlier decline of 2018--2020. For each we compare the change in sales revenue with the changes in the cost of products sold, the basic charge to the forest fund, general administrative costs, operating profit and the balance of the forest fund. Retention (H5) implies that the boom is absorbed mainly by the fund; the ratchet (H6) implies that administrative costs rise in the boom and do not fall in the declines.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Levels: administrative intensity and field costs (H1, H3)}
+
+PGL LP has the highest number of white-collar employees per 1000 ha in every year, 3.2--3.3, with no sign of convergence (Fig.~\ref{fig:staff}). The median of the other eight organisations is 1.4. The Nordic organisations employ 0.1--0.2 white-collar staff per 1000 ha, reflecting a different operating model in which a small professional staff manages large areas and contractors do almost all field work. The Central European organisations other than Poland employ 0.9--2.5 per 1000 ha, with LESY SR the closest to PGL LP.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig/fig1_staff.pdf}
+\caption{White-collar employees per 1000 ha of forest land, 2015--2024. Data: annual reports of the organisations (\ref{app:sources}).}\label{fig:staff}
+\end{figure}
+
+Table~\ref{tab:means} reports average values for 2016--2024. PGL LP spends 82 EUR/ha on white-collar salaries, twice the median of the other organisations (39 EUR/ha), and only ÖBf and BaySF spend similar amounts, but at revenues of about 510 EUR/ha compared with 325 EUR/ha in PGL LP. Relative to revenue, white-collar salaries in PGL LP (26\%) are the highest in the group and twice the median (13\%). Per cubic metre harvested, PGL LP spends 14.8 EUR on white-collar salaries against a median of 7.2 EUR.
+
+\begin{table}[htbp]\centering\scriptsize
+\begin{threeparttable}
+\caption{Average indicators, 2016--2024.}\label{tab:means}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+& \multicolumn{7}{c}{Per hectare} & \multicolumn{4}{c}{Per m$^3$ harvested} \\
+\cmidrule(lr){2-8}\cmidrule(lr){9-12}
+& White & Rev. & Sal. & Sal./rev. & Field & EBIT & Net & Rev. & Sal. & Field & EBIT \\
+& collars\tnote{a} & EUR & EUR & \% & EUR & EUR & contr. & EUR & EUR & EUR & EUR \\
+\midrule
+\"OBf (AT) & 1.2 & 513 & 79 & 16 & 131 & 66 & 60 & 152 & 23.7 & 39 & 19.2 \\
+L\v{C}R (CZ) & 2.1 & 463 & 46 & 10 & 206 & 98 & 67 & 59 & 5.8 & 26 & 13.8 \\
+BaySF (DE-BY) & 1.5 & 511 & 81 & 16 & 250 & 43 & 8 & 82 & 13.0 & 40 & 6.7 \\
+Mets\"ahallitus (FI) & 0.1 & 106 & 7 & 7 & 50 & 41 & 38 & 60 & 4.1 & 29 & 23.2 \\
+VMU (LT) & 1.5 & 201 & 31 & 16 & 80 & 36 & 56 & 56 & 8.7 & 22 & 10.0 \\
+LVM (LV) & 0.9 & 302 & 23 & 8 & 133 & 100 & 80 & 63 & 4.8 & 28 & 20.8 \\
+Sveaskog (SE) & 0.2 & 222 & 9 & 4 & 70 & 53 & 58 & 115 & 4.8 & 36 & 27.3 \\
+LESY SR (SK) & 2.5 & 304 & 48 & 16 & 152 & 10 & 7 & 63 & 10.1 & 32 & 2.2 \\
+\textbf{PGL LP (PL)} & 3.3 & 325 & 82 & 26 & 135 & 17 & 23 & 58 & 14.8 & 24 & 3.0 \\
+\midrule Median excl.\ PL & 1.4 & 303 & 39 & 13 & 132 & 48 & 57 & 63 & 7.2 & 30 & 16.5 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item[a] White-collar employees per 1000 ha. Rev.\ = revenue; Sal.\ = white-collar salaries; Field = payments to contractors and wages of own blue-collar workers; Net contr.\ = direct taxes and charges plus dividends minus subsidies. VMU field costs: 2020--2024 only; BaySF salaries: 2018--2024 only. Data: annual reports of the organisations (\ref{app:sources}).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+In contrast, the variables that depend on markets and on the forest resource are close to the median. Revenue per hectare (325 vs.\ 303 EUR) and per cubic metre (58 vs.\ 63 EUR), harvest per hectare (5.6 vs.\ 4.2 m$^3$) and harvest relative to increment (63\% vs.\ 55\%) do not set PGL LP apart. Field costs per hectare equal the median (135 vs.\ 132 EUR) and per cubic metre are below it (24 vs.\ 30 EUR), consistent with H3 and with the buyer power of PGL LP in the market for forest services.
+
+The difference appears in profit. PGL LP earns 17 EUR/ha and 3.0 EUR/m$^3$ of operating profit, against medians of 48 EUR/ha and 16.5 EUR/m$^3$. Its net contribution to public finances is 23 EUR/ha, less than half the median of 57 EUR/ha. Only LESY SR and BaySF contribute less. These results are consistent with H1.
+
+\subsection{Scale and market position (H1, H4)}
+
+Across all nine organisations, white-collar staff per hectare are not related to area (log--log slope $-0.42$, $p=0.43$; Fig.~\ref{fig:scale}). Without PGL LP the slope is $-1.49$ ($p=0.008$), but this relationship is driven entirely by the two Nordic organisations, which are large and very lean. Among the six Central European and Baltic organisations other than PGL LP the slope is zero ($p=0.99$), with a mean of 1.6 white-collar employees per 1000 ha. PGL LP is roughly twice this level while managing at least five times more land than any of them. Scale therefore cannot explain its administrative intensity, which supports H4.
+
+Market position is also associated with administrative intensity, although with nine organisations this can only be described, not tested. Organisations that manage a larger share of their country's forests have more white-collar staff per 1000 ha (Spearman rank correlation 0.80; exact permutation $p=0.01$) and lower operating profit per m$^3$ ($-0.77$), and those operating alongside a larger private forest sector are leaner ($-0.78$). The association does not depend on any single organisation: dropping each in turn leaves the rank correlation between 0.72 (without PGL LP) and 0.84. It is, however, confounded with history and with governance. The five post-socialist organisations all manage 40--77\% of their countries' forests, and within this group and within the four western organisations the correlations are weaker and not significant. The two organisations whose surplus the state did not claim in recent years, PGL LP and LESY SR, are also among those with the largest shares. We therefore read these figures as showing that PGL LP is an outlier in a direction consistent with the model on every dimension we can observe (scale, market position and governance of the surplus), not as evidence that market position by itself explains administrative costs.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.8\linewidth]{fig/fig2_scale.pdf}
+\caption{Forest area and white-collar employees per 1000 ha, averages 2016--2024 (log scales). The dashed line is a power-law fit excluding PGL LP.}\label{fig:scale}
+\end{figure}
+
+\subsection{Response to revenue (H2)}
+
+Fig.~\ref{fig:ebit} plots EBIT against revenue per hectare for each organisation. In six organisations, between 26 and 59 cents of each additional euro of revenue reached operating profit. In Sveaskog the slope is lower (0.15), but its revenue varied little over the period. In PGL LP and LESY SR the slope is 0.03: almost none of the additional revenue reached operating profit.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig/fig3_ebit_rev.pdf}
+\caption{Operating profit (EBIT) and revenue per hectare, 2016--2024. Each point is a year; lines are OLS fits. Note different axis scales.}\label{fig:ebit}
+\end{figure}
+
+The panel estimates confirm this pattern (Table~\ref{tab:fe}). Conditional on organisation and year effects, 43 cents of an additional euro of revenue per hectare reached EBIT in the other organisations, against 8 cents in PGL LP ($\gamma=-0.35$). In PGL LP a larger share of additional revenue went to white-collar salaries (13 vs.\ 4.5 cents) and to other costs (43 vs.\ 27 cents). Field costs responded similarly in both groups. In the placebo test, PGL LP has the most negative EBIT interaction of all nine organisations (rank 1 of 9, one-sided permutation $p=0.11$), followed by LESY SR. For white-collar salaries PGL LP ranks second, after LESY SR. The results are robust to excluding Sveaskog (whose costs are partly estimated), excluding LESY SR, restricting the sample to 2018--2024, and expressing all variables per cubic metre (EBIT interaction between $-0.33$ and $-0.41$).
+
+\begin{table}[htbp]\centering\small
+\begin{threeparttable}
+\caption{Response of EBIT and costs to revenue per hectare, 2016--2024.}\label{tab:fe}
+\begin{tabular}{lcccc}
+\toprule
+& EBIT & White-collar & Field & Other \\
+& & salaries & costs & costs \\
+\midrule
+Revenue ($\beta$) & 0.434 & 0.045 & 0.218 & 0.271 \\
+& (0.072) & (0.017) & (0.079) & (0.057) \\
+Revenue $\times$ PL ($\gamma$) & $-0.352$ & 0.085 & 0.077 & 0.161 \\
+& (0.066) & (0.020) & (0.050) & (0.065) \\
+Implied PL slope ($\beta+\gamma$) & 0.081 & 0.129 & 0.296 & 0.433 \\
+Rank of PL among 9 placebo $\gamma$ & 1 (lowest) & 2 (highest) & -- & -- \\
+Observations & 81 & 79 & 77 & 75 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item All models include organisation and year effects. Standard errors clustered by organisation in parentheses; with nine clusters and one treated organisation they understate uncertainty \citep{mackinnon2018}, so we report the permutation rank. A wild cluster bootstrap gives $p=0.26$ for $\gamma$ in the EBIT equation, but this procedure is known to be unreliable with a single treated cluster.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+Fig.~\ref{fig:decomp} shows where the additional revenue went. Between 2016--2019 and 2022--2024, revenue per hectare rose by 128 EUR in PGL LP. Of this, 20\% went to white-collar salaries, 41\% to field costs, 35\% to other costs and 4.5\% to operating profit. The number of white-collar employees per hectare did not change, so the rise in salaries reflects higher pay: the average white-collar salary cost in PGL LP rose from about 1,800 to 2,700 EUR per month between 2016 and 2024. LESY SR shows almost the same split (22\%, 45\%, 28\% and 5\%). In ÖBf, LČR, LVM and Metsähallitus, 26--50\% of the increase reached operating profit, and in VMU 54\%. BaySF is a special case: its operating profit fell despite higher revenue, at a time when a large share of its harvest was salvage logging after disturbances \citep{seliga2026}.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig/fig4_decomp.pdf}
+\caption{Decomposition of the change in revenue per hectare between 2016--2019 and 2022--2024. Numbers above bars show the change in revenue (EUR/ha). VMU is omitted because field costs are missing before 2020.}\label{fig:decomp}
+\end{figure}
+
+\subsection{Evidence from within PGL LP, 2008--2025 (H5, H6)}
+
+Fig.~\ref{fig:lplong} and Table~\ref{tab:episodes} show how PGL LP responded to changes in revenue. Between 2020 and 2022 sales revenue rose by PLN 6.3 billion. Operating profit rose by only PLN 0.35 billion. The basic charge to the forest fund rose from PLN 1.05 to 2.98 billion, and the balance of the fund from PLN 0.73 to 3.18 billion. According to NIK, the rate of the charge was raised from almost 18\% to 22\% of timber sales at the request of the Director General, which moved free resources from forest districts to the fund, and the fund grew by 268\% in 2022 \citep{nik2025}. The fund has stayed at PLN 3.2--3.8 billion since then. Most of the windfall was therefore retained in a reserve controlled by the organisation, neither reported as profit nor paid to the state, as predicted by H5.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig/fig5_lp_long.pdf}
+\caption{PGL LP, 2008--2025: (a) sales revenue, cost of products sold and general administrative costs; (b) basic charge to the forest fund and fund balance at the end of the year. PLN billion, nominal. General administrative costs and cost of products sold are not reported for 2010. Data: \citet{pgl_sfg_series}.}\label{fig:lplong}
+\end{figure}
+
+\begin{table}[htbp]\centering\small
+\begin{threeparttable}
+\caption{Changes in revenue, costs and the forest fund of PGL LP in three episodes (PLN billion).}\label{tab:episodes}
+\begin{tabular}{lrrr}
+\toprule
+& 2018$\to$2020 & 2020$\to$2022 & 2022$\to$2025 \\
+\midrule
+Sales revenue & $-1.10$ & $+6.32$ & $-2.49$ \\
+Cost of products sold & $-0.90$ & $+4.13$ & $-2.15$ \\
+\quad of which basic charge to forest fund & $-0.22$ & $+1.93$ & $-1.77$ \\
+General administrative costs & $-0.13$ & $+1.63$ & $+0.29$ \\
+Operating profit & $-0.02$ & $+0.35$ & $-0.37$ \\
+Forest fund balance (end of year) & $-0.15$ & $+2.45$ & $+0.55$ \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item Operating profit = sales revenue plus other operating income minus cost of products sold, general administrative costs and other operating costs. Data: \citet{pgl_sfg_series}.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+General administrative costs rose by PLN 1.63 billion during the boom. When revenue then fell by PLN 2.49 billion, the cost of products sold fell by PLN 2.15 billion, most of it through a lower charge to the forest fund, but administrative costs rose by a further PLN 0.29 billion, to PLN 5.39 billion in 2025. Their share of sales revenue rose from 35\% in 2022 to 45\% in 2025, the highest in the series. The earlier decline of 2018--2020 shows a similar asymmetry on a smaller scale: revenue fell by PLN 1.10 billion and administrative costs by only PLN 0.13 billion. This is the pattern predicted by H6. Operating profit stayed between 2.6\% and 7.6\% of sales in every year except 2011 (11\%), whatever happened to revenue.
+
+The time series does not support a simple story of wage capture. Employment was stable at 25--26 thousand full-time equivalents throughout. The average monthly wage in PGL LP rose from PLN 4.8 thousand in 2008 to PLN 12.5 thousand in 2025, but its ratio to the national average wage peaked at about 2.0 in 2012 and fell to 1.4 in 2024--2025 \citep{pgl_sfg_series,gus2026}. General administrative costs per employee grew by a factor of 2.6 between 2008 and 2025, less than the national average wage (3.0). Administrative spending is therefore high in level and sticky downward, but it has not grown faster than wages in the economy. The surplus of the boom years was mainly retained rather than paid out as higher relative pay.
+
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Interpretation and alternative explanations}
+
+\paragraph{Interpretation} The two kinds of evidence fit together. Across organisations, PGL LP has administrative intensity twice the median, which its size cannot explain; its field costs and revenues are normal; and its operating profit does not respond to revenue. LESY SR, the other organisation in which the state has not claimed the surplus in recent years, shows the same response, while organisations that transfer a profit-based dividend show a clear rise in operating profit during the boom. Within PGL LP, the boom was absorbed mainly by an internal levy booked as a cost and credited to a fund controlled by the organisation, and administrative costs rose and did not fall afterwards. Part of the ``other costs'' that absorbed additional revenue in the cross-country comparison is therefore an internal transfer to the forest fund rather than spending. This changes the interpretation of H2: low and unresponsive operating profit reflects retention as well as spending, and both are consistent with weak incentives to report a surplus that the owner could claim.
+
+\paragraph{Alternative explanations} Higher administrative intensity in PGL LP may partly reflect tasks that other organisations do not perform or report in the same way: the Forest Guard, fire protection, forest education, nature protection on a large share of the managed area and in-house preparation of forest management plans. Differences in outsourcing and in the classification of staff as white- or blue-collar may also matter; in PGL LP, nearly all employees are classified as white-collar because field work is contracted out. Several organisations in the comparison group, however, perform similar public tasks \citep{seliga2026}. More importantly, these explanations predict a persistently higher \emph{level} of administrative costs, not their co-movement with timber revenue. Public tasks did not expand in 2022--2024 in proportion to timber prices. The response of costs and profit to revenue therefore helps to distinguish between mission-related costs and discretionary spending.
+
+A second alternative is that the boom coincided with higher costs of salvage logging after disturbances, which raised field and other costs. This explains the BaySF pattern but not the Polish one: in PGL LP field costs per cubic metre remained below the median, and the share of salvage logging in Poland fell in 2024 \citep{seliga2026}. A third is that wage inflation in Poland was higher than elsewhere. Higher wage growth would raise costs in all Polish sectors, but it would not explain why PGL LP spends twice the median share of revenue on white-collar salaries in every year, including before the boom.
+
+A fourth alternative is that the forest fund is a prudent buffer against disturbances and price falls. This explains why some reserve is held, but not why the fund was increased fourfold in a single year by raising the levy, why it was not drawn down when revenue fell in 2023--2025, or why NIK found parts of it used for promotion and image-building \citep{nik2025}.
+
+\subsection{Implications for non-market forest functions}\label{sec:nonmarket}
+
+The financing rules that keep the surplus inside PGL LP also shape the provision of non-market functions. Revenue, the levy paid to the state and the charge to the forest fund all depend on timber sales. Every hectare withdrawn from harvest for recreation or nature protection therefore reduces the resources available to the organisation, while the social benefits accrue to visitors and to the public, not to the manager. The organisation also prepares the forest management plans that set harvest levels and set-asides, so the same body that depends on timber revenue decides how much timber to forgo. Its position as the dominant supplier of timber adds a further pressure: any reduction of harvest in PGL LP is a reduction of national timber supply, which gives the wood-processing industry, the organisation's only large group of customers, a strong interest in opposing it.
+
+Evidence from a national study of forest ecosystem services in Poland is consistent with H7, although it was not designed as a test of it \citep{raportLP2026}. Disputes and local initiatives against forest management are more frequent in forest districts with higher population density (incidence rate ratio 1.38 per 100 inhabitants/km$^2$), higher recreational potential (1.36 per 10 points of the potential index) and lower forest cover (0.37), and they concern mainly old stands. Conflicts therefore concentrate where the recreational value of forests is highest. A spatial optimisation in the same study found that redistributing harvest intensity between forest complexes, reducing it in forests most valuable for recreation and increasing it where social and ecological losses are smaller, could raise annual recreational benefits by PLN 0.6--2.1 billion without changing the total opportunity cost of timber and without intensifying management in lynx habitats and corridors. The current allocation of harvest is thus far from one that would maximise social benefits at a given timber cost. On the spending side, NIK found that the forest fund financed PLN 37.9 million of promotional and image-building activities in 2020--2023 \citep{nik2025}.
+
+These results are illustrative. Conflicts reflect high demand as well as possible under-provision, and an optimum computed from a model is a demanding benchmark for any manager. A direct test of H7 would ask whether harvest intensity at the level of stands or forest complexes declines with their recreational and ecological value, conditional on stand age, species, site and timber value. If the organisation responded to non-market values, it should; under the incentives described here, it need not. We leave this test for future work.
+
+The multitask perspective also qualifies the policy conclusions. Giving the state a stronger claim on profit would reduce discretionary spending and retention, but it would also raise the cost to managers of forgoing harvest. A reform that only strengthened profit incentives could therefore worsen the provision of non-market functions. The two problems have to be addressed together.
+
+\subsection{Policy implications and limitations}
+
+\paragraph{Policy implications} The model suggests that the efficiency of a self-financing state forest organisation depends less on its size or legal form than on who claims the surplus and who monitors costs. Four reforms follow. First, replace the levy on timber revenue with a rule-based claim on surplus, such as a dividend or a share of operating profit, set in advance to avoid ad hoc expropriation, and define it on the surplus before internal transfers to reserves. A predictable claim gives the owner a reason to monitor costs without giving managers a reason to spend or park the surplus before it can be taken. Internal reserves should be capped and their use reported. Second, separate planning and monitoring from implementation, so that the organisation does not supervise itself. Third, set explicit, spatially differentiated objectives for non-market functions, for example targets for set-asides and reduced harvest in forests of high recreational or ecological value, and finance them through contracts or budget lines that compensate forgone timber revenue. This makes their costs visible, protects them from stronger profit incentives and prevents them from becoming a general justification for overheads. Fourth, base these objectives on valuation and mapping of non-market functions rather than on the organisation's own judgement, so that the allocation of harvest can be compared with what society would choose.
+
+\paragraph{Limitations} The comparison relies on published financial statements prepared under different accounting standards. The harmonisation in the source data reduces but does not remove differences in the scope of administrative costs and in the classification of employees. With nine organisations the evidence is comparative, and governance is observed rather than varied, so we cannot rule out other organisation-specific factors that coincide with governance. In particular, we cannot separate the effect of who claims the surplus from that of market dominance; both point in the same direction and both are extreme in Poland. The benchmark is relative: the comparison organisations are themselves public and need not be efficient. Statistical inference with one treated organisation is limited; we therefore rely on consistent patterns across several indicators and on a second, independent source of evidence over time rather than on a single test. The time series for PGL LP is descriptive: it shows how the organisation responded to large revenue changes, but it cannot separate managerial choice from rules set by the supervising minister. Finally, cost data by type (wages, social contributions, materials, services) would allow a finer test of which administrative costs are sticky.
+
+\section{Conclusions}
+
+Self-financing state forest organisations in Europe face similar markets and missions but differ widely in their costs. Using a ten-year panel of nine organisations, we find that the Polish State Forests combine the largest scale with the highest administrative intensity, normal revenues and field costs, low operating profit and a small net contribution to public finances. When timber prices rose, almost none of the additional revenue reached operating profit. The organisation's own reports for 2008--2025 show where it went: into an internal fund financed by a levy that was raised during the boom, while administrative costs rose and did not fall afterwards. Relative pay did not rise. A simple model of managerial discretion explains this pattern: where no owner effectively claims the surplus and the organisation controls its own reserves, managers have weak incentives to report a surplus and to cut costs. The same response of profit appears in Slovakia, where transfers to the state have been suspended. The same financing rules give little reason to forgo timber where recreation and nature are most valuable, and evidence on conflicts and spatial optimisation suggests that harvest is not allocated where social benefits would be highest. Fulfilling the multifunctional mandate of the Forest Act therefore requires two reforms together: making the state a predictable residual claimant, and setting and financing non-market objectives explicitly, with planning separated from implementation.
+
+\section*{Data availability}
+The data are taken from the published annual reports listed in \ref{app:sources}. The harmonised panel and code will be made available \tbd{repository}.
+
+\section*{Declaration of competing interest}
+\tbd{To be completed.}
+
+\section*{Acknowledgements}
+We thank Arkadiusz Seliga for sharing his compilation of the comparative data and the correspondence with the organisations. \tbd{Funding; permission to use the data.}
+
+
+\appendix
+\section{Data sources}\label{app:sources}
+\begin{table}[htbp]\centering\footnotesize
+\caption{Documents used to compile the panel, by organisation.}
+\begin{tabular}{p{2.4cm}p{10.8cm}}
+\toprule
+Organisation & Documents\\
+\midrule
+ÖBf & Nachhaltigkeitsbericht (Zahlen \& Fakten) / Wald Spezial; Jahresabschluss and Konzernlagebericht \citep{obf_series}\\
+LČR & Výroční zpráva \citep{lcr_series}\\
+BaySF & Jahresabschluss; Statistikband (financial year July--June) \citep{baysf_series}\\
+Metsähallitus & Vuosikertomus / Vuosi- ja vastuullisuusraportti; Tilinpäätös ja toimintakertomus (business operations group only) \citep{metsa_series}\\
+VMU & Finansinių ataskaitų rinkinys; Veiklos ataskaita (from 2018; for 2015--2017, data on the 42 former forest enterprises provided by the organisation) \citep{vmu_series}\\
+LVM & Gada pārskats \citep{lvm_series}\\
+PGL LP & Sprawozdanie finansowo-gospodarcze; Rachunek zysków i strat; Sprawozdanie finansowe, Załącznik 7 \citep{pgl_series}\\
+Sveaskog & Års- och hållbarhetsredovisning \citep{sveaskog_series}\\
+LESY SR & Výročná správa \citep{lsr_series}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{theory,sources,seliga,lit}
+\end{document}

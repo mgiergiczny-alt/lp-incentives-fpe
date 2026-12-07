@@ -1,0 +1,171 @@
+                                                                                                                                    BILANS
+                                                                                                               Państwowego Gospodarstwa Leśnego Lasy Państwowe
+                                                                                                                          na dzień 31 grudnia 2025 roku
+
+PAŃSTWOWE GOSPODARSTWO LEŚNE LASY PAŃSTWOWE                                                                                                                                                                                                                     w  złotych
+                                                                                                                 Stan na koniec                                                                                                         Stan na koniec
+                                                                                                bieżęcego                       poprzedniego                                                                           bieżęcego                      poprzedniego
+Lp.                                AKTYWA                                                                                                               Lp.                       PASYWA
+                                                                                             roku obrotowego                  roku obrotowego                                                                       roku obrotowego                 roku obrotowego 
+  1                                              2                                                   3                                Q                  5                                  S                               T                               U
+
+ 01 A.  AKTYWA  TRWAàE                                                                        10 318 023 472,63                   9 979 526 488,13      65    A.  KAPITAà   FUNDUSZ   WàASNY                         15 465 419 219,73               15 111 188 251,31
+ 02 I.      Wartości niematerialne i prawne                                                               36 139 415,04              10 917 657,36      SS    I.   Kapitał zasobw Lasw Państwowych                 10 828 857 936,44               10 215 970 980,97
+ 03          1. Koszty zakończonych prac rozwojowych                                                          61 004,70                 139 312,69      ST    II. Kapitał zasobw LP z aktualizacji wyceny              340 277 460,28                  344 480 278,69
+ 04          2. Inne wartości niematerialne i prawne                                                      36 078 410,34              10 778 344,67      SU    III. Fundusz  leśny                                     3 725 574 735,05                3 793 087 882,95
+ 05          a licencje i autorskie prawa majętkowe                                                       35 288 160,79               9 751 260,84      SV    IV. Zysk  strata  z lat ubiegłych                          -7 532 779,69                   -6 578 832,80
+ 06          b pozostałe wartości niemat.i prawne                                                            790 249,55               1 027 083,83      70         1. Zysk  wielkość dodatnia
+ 07          3. Zaliczki na wartości niematerialne                                                                                                      71         2. Strata  wielkość ujemna                              -7 532 779,69                   -6 578 832,80
+                  i prawne                                                                                                                              72    V. Zysk  strata  netto                                      578 241 867,65                  764 227 941,50
+ 08 II. Rzeczowe  aktywa  trwałe                                                              10 154 155 127,92                   9 843 961 766,46      73         1. Zysk netto  wielkość dodatnia                       578 241 867,65                  764 227 941,50
+ 09          1. Środki trwałe                                                                  9 822 556 697,08                   9 500 842 263,12      TQ         2. Strata netto  wielkość ujemna
+             a grunty  w  tym prawo użytkowania                                                                                                                    3. Odpisy z zysku netto w cięgu roku 
+ 10                                                                                                                                                     75
+                wieczystego gruntu                                                               1 291 191 345,80                 1 070 426 504,00                    obrotowego  wielkość ujemna  
+             b budynki, lokale, prawa do lokali i obiekty                                                                                                     B.  ZOBOWIĄZANIA  I  REZERWY
+ 11                                                                                                                                                     TS
+                inżynierii lędowej i wodnej                                                      8 034 664 388,75                 7 897 001 732,05
+ 12          c urzędzenia techniczne i maszyny                                                     289 245 818,84                   299 206 012,61                  NA  ZOBOWIĄZANIA                                   3 848 566 047,84                  4 041 538 119,97
+ 13          d   środki transportu                                                                 159 427 988,69                   185 444 819,09      TT    I.   Rezerwy  na  zobowięzania                             839 075 299,96                    986 037 094,55
+                                                                                                                                                                   1. Rezerwa z tytułu odroczonego podatku 
+ 14          e inne środki trwałe                                                                                                                       TU
+                                                                                                          48 027 155,00              48 763 195,37                    dochodowego                                           14 421 684,50                  10 119 627,92
+                                                                                                                                                                   2. Rezerwa na świadczenia emerytalne i 
+ 15          2. Środki trwałe w budowie                                                                                                                 TV
+                                                                                                     331 598 430,84                342 642 233,03                     podobne                                             794 370 611,83                  951 428 077,20
+ 16          3. Zaliczki na środki trwałe w budowie                                                                                    477 270,31       80          J długoterminowa                                      665 613 662,30                  815 819 778,45
+ 17 III. Należności  długoterminowe                                                                   1 576 885,63                   1 543 228,39       81          J krtkoterminowa                                     128 756 949,53                  135 608 298,75
+ 18         1. Od pozostałych jednostek                                                               1 576 885,63                   1 543 228,39       82         3. Pozostałe rezerwy                                    30 283 003,63                   24 489 389,43
+ 19 IV. Inwestycje  długoterminowe                                                                  108 087 913,15                 106 967 344,38       83          J długoterminowe                                       14 175 161,90                   12 910 375,03
+ 20          1. Nieruchomości                                                                        59 184 055,86                  58 060 742,24       UQ          J krtkoterminowe                                      16 107 841,73                   11 579 014,40
+ 21          2. Wartości niematerialne i prawne                                                                                                         85    II. Zobowięzania  długoterminowe                             20 763 284,20                   12 164 579,41
+ 22          3. Długoterminowe aktywa finansowe                                                           48 903 857,29              48 906 602,14      US         1. Wobec pozostałych jednostek                          20 763 284,20                   12 164 579,41
+ 23          a w  pozostałych jednostkach                                                                 48 903 857,29              48 906 602,14      UT         a pożyczki                                                 373 632,00                      560 448,00
+ 24           J udziały lub akcje                                                                         47 876 837,22              47 878 837,22      UU         b kredyty
+ 25           J inne papiery wartościowe                                                                                                                UV         c inne zobowięzania finansowe
+ 26           J udzielone pożyczki                                                                                                                      90         d inne                                                 20 389 652,20                     11 604 131,41
+ 27           J inne długoterm. aktywa finansowe                                                           1 027 020,07               1 027 764,92      91    III. Zobowięzania  krtkoterminowe                       2 089 482 149,62                  2 091 615 675,85
+ 28    4. Inne inwestycje długoterminowe                                                                                                                92         1. Wobec pozostałych jednostek                      1 995 282 709,81                  2 007 010 503,43
+ 29 V. Długoterminowe  rozliczenia                                                                                                                      93         a pożyczki                                                186 816,00                        140 112,00
+            miĊdzyokresowe                                                                                18 064 130,89              16 136 491,54      VQ         b kredyty                                                     329,90
+             1. Aktywa z tytułu odroczonego podatku 
+ 30                                                                                                        9 737 424,41               8 568 215,65      95         c inne zobowięzania finansowe
+                dochodowego
+                                                                                                                                                                   d z tytułu dostaw i usług, o okresie 
+ 31          2. Inne rozliczenia miĊdzyokresowe                                                                                                         VS
+                                                                                                           8 326 706,48               7 568 275,89                   wymagalności:                                        640 915 007,29                  694 708 328,45
+ 32 B .  AKTYWA  OBROTOWE                                                                        8 995 961 794,94                 9 173 199 883,15      VT          J do 12 miesiĊcy                                      626 259 835,27                  686 417 098,58
+ 33 I.      Zapasy                                                                                  392 354 975,85                 472 508 236,66       VU          J powyżej 12 miesiĊcy                                  14 655 172,02                    8 291 229,87
+ 34          1. Materiały                                                                            53 510 173,15                  59 205 503,00       VV         e zaliczki otrzymane na dostawy i usługi                44 716 357,40                   52 052 951,80
+ 35          2. Płprodukty i produkty w toku                                                         5 684 572,90                   6 565 620,16       100        f   zobowięzania wekslowe
+ 36          3. Produkty gotowe                                                                     283 060 656,47                 361 588 504,91       101        g z tytułu podatkw i ceł                              254 356 002,79                  229 508 926,68
+ 37          4. Towary                                                                               49 680 363,57                  44 624 094,95       102        h z tytułu dotacji                                         249 963,93                      860 932,62
+                                                                                                                                                                   i z tytułu ubezpieczeń społecznych i 
+ 38          5. Zaliczki na dostawy                                                                         419 209,76                   524 513,64     103          zdrowotnych oraz innych tytułw publiczno-
+                                                                                                                                                                     prawnych                                             320 408 985,04                  278 791 159,95
+ 39 II. Należności  krtkoterminowe                                                                 778 767 878,34                 744 883 614,91       104        j   z tytułu wynagrodzeń                               291 894 978,05                  267 023 052,92
+ 40          1. Należności od pozostałych jednostek                                                 778 767 878,34                 744 883 614,91       105        k zobowięzania wewnętrzbranżowe
+ 41          a   z tyt.dostaw i usług, o okresie spłaty:                                            541 447 107,64                 538 284 366,75       106        l   inne                                               442 554 269,41                  483 925 039,01
+ 42           J do 12 miesiĊcy                                                                      540 161 109,83                 538 249 213,87       107        2. Fundusze specjalne                                   94 199 439,81                   84 605 172,42
+                                                                                                                                                                      Zakładowy Fundusz Świadczeń 
+ 43           J powyżej 12 miesiĊcy                                                                                                                     108
+                                                                                                           1 285 997,81                  35 152,88                 J Socjalnych                                             94 199 439,81                  84 605 172,42
+ QQ          b z tytułu podatkw i ceł                                                                    60 947 941,29              18 766 450,40      109         J Fundusz Nagrd
+ 45          c z tytułu dotacji                                                                            7 477 581,00               9 766 439,98      110 IV. Rozliczenia  miĊdzyokresowe                               899 245 314,06                  951 720 770,16
+             d   z tytułu ubezpieczeń społecznych i 
+ QS              zdrowotnych oraz innych tytułw                                                                                                        111        -  długoterminowe
+                 publiczno-prawnych                                                                                                         3 312,88                                                                      771 142 970,30                  806 071 036,57
+ QT          e należności wewnętrzbranżowe                                                                                                              112         J krtkoterminowe                                     128 102 343,76                  145 649 733,59
+ QU           f   inne                                                                             166 097 756,88                   174 168 365,88      113
+ QV          g dochodzone na drodze sędowej                                                          2 797 491,53                     3 894 679,02      114
+ 50 III. Inwestycje  krtkoterminowe                                                             7 774 316 050,69                 7 912 052 406,82      115
+ 51          1. Krtkoterminowe aktywa finansowe                                                 7 774 316 050,69                 7 912 052 406,82      116
+ 52          a   w pozostałych jednostkach                                                          10 398 911,48                    28 799 208,42      117
+ 53           J udziały lub akcje                                                                                                                       118
+ 54           J inne papiery wartościowe                                                                                                                119
+ 55           J udzielone pożyczki                                                                                                                      120
+ 56           -  inne krtkoterminowe aktywa finansowe                                              10 398 911,48                    28 799 208,42      121
+ 57          b środki pieniĊżne i inne aktywa pieniĊżne                                          7 763 917 139,21                 7 883 253 198,40      122
+ 58           J środki pieniĊżne w kasie                                                             2 214 059,30                     2 902 874,20      123
+ 59           J środki pieniĊżne na rachunkach                                                   7 726 936 405,85                 4 359 112 285,32      124
+ 60           J inne środki pieniĊżne                                                               34 766 674,06                 3 521 238 038,88      125
+ 61           J inne aktywa pieniĊżne                                                                                                                   126
+ 62     2. Inne inwestycje krtkoterminowe                                                                                                              127
+ 63 IV. Krtkoterminowe  rozliczenia                                                                                                                    128
+            miĊdzyokresowe                                                                                50 522 890,06              43 755 624,76
+ SQ                       SUMA  AKTYWÏW                                                       19 313 985 267,57                19 152 726 371,28        129                   SUMA  PASYWÏW                          19 313 985 267,57               19 152 726 371,28
+
+                                  Andrzej Czerski                                                                                                                                                                              b ~
+                                                                                                                                           b                                       ^~
+                                              Sporzędził:                                                     ^       ~                                                                                      ^~ d
+                                                                                                                            ^ g~ `                                               d                       t~~
+                       Warszawa, 21 maja 2026r.                                                               g~ ` a~~W OMOSKMRKON                                                                                   a~~W OMOSKMRKON MUWNTWQN
+                                     miejscowość i data                                                                                    MTWOOWOV HMODMMD                                     t~~                         HMODMMD
+                                                                                                                             Andrzej Czerski                                                                        Adam Wasiak
+                                                                                                                           Podpis głownego ksiĊgowego                                                             Podpis kierownika jednostki
+)                                                RACHUNEK  ZYSKÏW  I  STRAT
+                                       Państwowego Gospodarstwa Leśnego Lasy Państwowe
+                                                        za  rok  2025
+
+PAŃSTWOWE GOSPODARSTWO LEŚNE LASY PAŃSTWOWE 
+                                                                                                  Rok                        Rok
+Lp.                                    Wyszczeglnienie
+                                                                                                bieżęcy                    poprzedni
+ 1                              2                                                                   3                            Q
+01 A. Przychody netto ze sprzedaży produktw i towarw                                     11 978 449 264,08           12 162 959 332,03
+02    I. Przychody netto ze sprzedaży produktw,  z tego :                                 11 707 518 870,26           11 851 417 144,41
+03    -  działalności administracyjnej                                                         34 689 567,71               33 633 465,02
+04    -  działalności podstawowej                                                          11 150 823 282,55           11 309 581 701,96
+05    -  działalności ubocznej                                                                 84 679 049,52               77 805 081,50
+06    -  działalności dodatkowej                                                               36 741 662,39               33 892 026,65
+07    -  działalności socjalno-bytowej                                                         64 134 744,47               60 223 042,44
+08    -  przychody ze sprzedaży produktw  przez zakłady                                      336 450 563,62              336 281 826,84
+09    II. Przychody netto ze sprzedaży towarw                                                270 930 393,82              311 542 187,62
+10 B. Koszty sprzedanych produktw i towarw                                                6 428 157 740,11            7 350 159 175,62
+11    I. Koszt wytworzenia sprzedanych produktw,  z tego :                                 6 197 135 486,54            7 082 321 216,75
+12    -  działalności administracyjnej                                                        207 405 267,17              186 582 527,24
+13    -  działalności podstawowej                                                           5 487 984 094,44            6 415 470 074,51
+14    -  działalności ubocznej                                                                 55 218 869,48               51 406 255,35
+15    -  działalności dodatkowej                                                               52 468 970,43               47 381 898,30
+16    -  działalności socjalno-bytowej                                                         74 690 884,31               69 757 903,41
+17    -  koszt wytworzenia sprzedanych produktw  przez zakłady                               319 367 400,71              311 722 557,94
+18    II. Wartość sprzedanych  towarw                                                        231 022 253,57              267 837 958,87
+19 C. Zysk   strata   brutto ze  sprzedaży   A - B                                          5 550 291 523,97            4 812 800 156,41
+20 D. Koszty  sprzedaży
+21 E. Koszty oglnego zarzędu                                                                5 391 074 771,50           4 587 179 421,06
+22 F. Zysk   strata   ze  sprzedaży   C - D - E                                                159 216 752,47             225 620 735,35
+23 G. Pozostałe  przychody  operacyjne                                                         589 550 509,92             625 548 710,82
+24    I.  Zysk z tytułu rozchodu niefinansowych aktyww  trwałych
+25    II.  Dotacje                                                                              80 427 725,90              87 157 797,94
+26    III.  Aktualizacja wartości aktyww  niefinansowych                                        8 060 784,23               7 120 311,76
+27    IV. Inne przychody operacyjne                                                            501 061 999,79             531 270 601,12
+28 H. Pozostałe  koszty  operacyjne                                                            257 517 339,84             212 556 719,12
+29    I. Strata z tytułu rozchodu niefinansowych aktyww  trwałych                              25 200 111,80              17 083 892,72
+30    II.  Aktualizacja wartości aktyww  niefinansowych                                        28 324 268,77              12 224 981,09
+31    III. Inne koszty operacyjne                                                              203 992 959,27             183 247 845,31
+32 I. Zysk   strata   z działalności operacyjnej   F + G - H                                   491 249 922,55             638 612 727,05
+33 J. Przychody  finansowe                                                                     174 907 121,46             230 024 998,35
+34    I.  Dywidendy i udziały w zyskach
+35    II.  Odsetki                                                                             172 897 693,68             226 189 157,06
+36    III. Zysk z tytułu rozchodu aktyww finansowych
+37    IV.Aktualizacja wartości aktyww finansowych
+38    V. Inne                                                                                     2 009 427,78               3 835 841,29
+39 K. Koszty  finansowe                                                                          15 869 604,43              12 139 949,58
+40    I.  Odsetki                                                                                 1 191 813,00               1 042 478,34
+41    II. Strata z tytułu rozchodu aktyww finansowych                                                2 000,00
+42    III. Aktualizacja wartości aktyww finansowych
+43    IV. Inne                                                                                  14 675 791,43              11 097 471,24
+QQ L. Zysk  strata  brutto  I + J - K                                                          650 287 439,58             856 497 775,82
+45 M. Podatek dochodowy                                                                         72 045 571,93              92 269 834,32
+QS    I.  CzĊść bieżęca                                                                         68 926 674,00              91 631 417,00
+QT    II. CzĊść odroczona                                                                        3 118 897,93                 638 417,32
+QU N. Pozostałe obowięzkowe zmniejszenie zysku 
+QV O. Zysk  strata   netto   L - M - N                                                         578 241 867,65             764 227 941,50
+
+       Andrzej Czerski                                                                Warszawa, 21 maja 2026r.
+       Sporzędził:                                                                      miejscowość i data
+
+
+                                                                                          Andrzej Czerski              Adam Wasiak
+                                                                                          Podpis głownego ksiĊgowego   Podpis kierownika jednostki
+)
